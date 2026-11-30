@@ -1,0 +1,11 @@
+Alternativa correta: c) 1 9
+
+typedef struct { int x, y; } P;
+P a = {1, 2}, b;
+b = a;
+b.x = 9;
+printf("%d %d\n", a.x, b.x);
+
+
+A atribuição b = a copia os valores dos campos da estrutura a para b. Como as estruturas são independentes após a cópia,
+a alteração de b.x para 9 não modifica a.x, que permanece com o valor 1. Portanto, a saída é 1 9.

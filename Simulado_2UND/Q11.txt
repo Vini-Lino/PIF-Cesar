@@ -1,0 +1,9 @@
+Alternativa correta: b) 9 PROVA2026
+
+char s[20] = "PROVA";
+strcat(s, "2026");
+printf("%d %s\n", strlen(s), s);
+
+
+A função strcat() concatena a string "2026" ao final de "PROVA", formando "PROVA2026". Em seguida, a função strlen() retorna a quantidade de caracteres
+da string, desconsiderando o terminador nulo (\0). Como a string resultante possui 9 caracteres, a saída é 9 PROVA2026, correspondendo à alternativa b.

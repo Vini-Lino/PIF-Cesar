@@ -1,0 +1,13 @@
+Alternativa correta: a) 10
+
+int f(int n) {
+    if (n <= 1) return 1;
+    return n + f(n - 1);
+}
+
+
+A função utiliza recursividade, ou seja, chama a si mesma com um valor menor de n até atingir uma condição de parada.
+Na chamada f(4), como 4 é maior que 1, a função retorna 4 + f(3). Em seguida, f(3) retorna 3 + f(2), e f(2) retorna 2 + f(1).
+Quando n chega a 1, a condição "n <= 1" é verdadeira, fazendo a função retornar 1, terminando assim a execução do código.
+Com isso, os resultados são calculados de trás pra frente f(1) = 1, f(2) = 3, f(3) = 6, e f(4) = 10 (1 + 2 + 3 + 4 = 10), portanto, o valor retornado pela
+chamada f(4) é 10.

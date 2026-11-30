@@ -1,0 +1,16 @@
+Alternativa correta: c) 5
+
+int op = 2, t = 0;
+switch (op) {
+    case 1: t += 1;
+    case 2: t += 2;
+    case 3: t += 3; break;
+    case 4: t += 4;
+}
+printf("%d\n", t);
+
+Quando um case é executado, o programa continua executando os próximos case automaticamente, até encontrar um break ou chegar ao fim do switch,
+a variável op é definida com o valor 2, logo, o "switch (op)" que agora é "switch (2)", vai começar a partir do case 2, a variável "t" começa
+inicialmente com 0,o case 2 adiciona 2 (0 + 2 = 2), como o case continua e não há nenhum "break", o código vai direto para o case 3, que adiciona
+mais 3, como o valor de t agora é 2 por conta do case 2, no case 3, o valor aumenta em 3 (2 + 3 = 5), e logo em seguida, há um "break", logo, o código
+para aqui, com o valor de "t" sendo 5, o resultado do valor impresso é 5.

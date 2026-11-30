@@ -1,0 +1,16 @@
+Alternativa correta: b) Y e, em seguida, Z.
+
+int a = 8, b = 3;
+if (a > 5)
+    if (b > 5)
+        printf("X\n");
+else
+    printf("Y\n");
+printf("Z\n");
+
+
+O valor de a é 8, portanto, a condição a > 5 é verdadeira e o primeiro if é executado.
+Em seguida, o valor de b é 3, tornando a condição b > 5 falsa. Assim, o comando else, que está
+associado ao segundo if, é executado, imprimindo Y. Por fim, como o comando printf("Z\n")
+está fora das estruturas condicionais, ele também é executado. Portanto, a saída será Y e, em seguida,
+Z, correspondendo à alternativa B

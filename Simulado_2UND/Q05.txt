@@ -1,0 +1,20 @@
+Alternativa correta: d) 3 7
+
+void troca(int a, int b) {
+    int t = a;
+    a = b;
+    b = t;
+}
+int main() {
+    int x = 3, y = 7;
+    troca(x, y);
+    printf("%d %d\n", x, y);
+    return 0;
+}
+
+
+Na linguagem C, a passagem de parâmetros por valor significa que uma função recebe cópias dos valores das variáveis enviadas como argumentos.
+No programa, as variáveis x e y possuem inicialmente os valores 3 e 7, respectivamente. Ao chamar a função troca(x, y), são criadas cópias desses valores
+nos parâmetros a e b.
+Dentro da função, os valores de a e b são trocados, porém essa alteração ocorre apenas nas cópias locais, sem modificar os valores originais.
+Assim, após o termino da função, x continua valendo 3 e y continua valendo 7. Logo, a saída exibida será 3 7.

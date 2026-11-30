@@ -1,0 +1,11 @@
+Alternativa correta: d) 8
+
+typedef union {
+    char c[8];
+    int i;
+    double d;
+} Dado;
+
+
+Uma union compartilha a mesma região de memória entre seus membros, portanto seu tamanho é determinado pelo maior deles, considerando o alinhamento.
+Como o maior membro (char c[8] ou double d) ocupa 8 bytes, sizeof(Dado) retorna 8.
